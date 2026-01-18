@@ -1,4 +1,4 @@
-package com.rdt.service;
+package com.rdt.rdbms.service;
 
 import jakarta.annotation.PostConstruct;
 import org.springframework.beans.factory.annotation.Autowired;

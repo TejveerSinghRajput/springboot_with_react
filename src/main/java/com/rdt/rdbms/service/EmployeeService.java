@@ -1,7 +1,7 @@
-package com.rdt.service;
+package com.rdt.rdbms.service;
 
-import com.rdt.entity.EmployeeEntity;
-import com.rdt.repo.EmployeeRepo;
+import com.rdt.rdbms.entity.EmployeeEntity;
+import com.rdt.rdbms.repo.EmployeeRepo;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;

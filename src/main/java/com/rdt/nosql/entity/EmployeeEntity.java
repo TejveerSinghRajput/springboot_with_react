@@ -1,28 +1,24 @@
-package com.rdt.entity;
+package com.rdt.nosql.entity;
 
-import jakarta.persistence.*;
+import jakarta.persistence.Id;
+import org.springframework.data.mongodb.core.mapping.Field;
 
-@Entity
-@Table(name="Employees")
 public class EmployeeEntity {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long employeeId = -1;
+
     private String name;
     private String region;
 
-    @Column(name="salary")
+    @Field("salary" )
     private double dosh;
 
-    public EmployeeEntity(){
-
-    }
-    public EmployeeEntity(long employeeId, String name, double dosh,String region) {
+    public EmployeeEntity(long employeeId, String name, String region, double dosh) {
         this.employeeId = employeeId;
         this.name = name;
-        this.dosh = dosh;
         this.region = region;
+        this.dosh = dosh;
     }
 
     public long getEmployeeId() {

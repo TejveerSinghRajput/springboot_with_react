@@ -1,6 +1,6 @@
-package com.rdt.repo;
+package com.rdt.rdbms.repo;
 
-import com.rdt.entity.EmployeeEntity;
+import com.rdt.rdbms.entity.EmployeeEntity;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.Query;
